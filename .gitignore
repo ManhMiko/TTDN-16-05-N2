@@ -1,0 +1,68 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+
+# =========================
+# Virtual Environment
+# =========================
+venv/
+env/
+ENV/
+.venv/
+
+# =========================
+# Odoo generated files
+# =========================
+*.log
+*.pid
+*.lock
+
+# Odoo filestore (RẤT NẶNG)
+odoo/filestore/
+filestore/
+
+# Session & cache
+.odoo/
+.local/
+
+# =========================
+# Database backup
+# =========================
+*.dump
+*.sql
+*.backup
+
+# =========================
+# IDE / Editor
+# =========================
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# =========================
+# OS
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Node / Web (nếu có)
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# Environment variables
+# =========================
+.env
+
